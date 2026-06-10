@@ -1,0 +1,23 @@
+BiblioRAPIRO — Resumen del Dataset
+==================================================
+
+Total de libros: 1675
+
+Distribución por categoría:
+  Informática e Ingeniería en Sistemas           177 ██████████████████████████████████████████████████████████
+  Administración y Ciencias Económicas           209 ████████████████████████████████████████████████████████████████████
+  Derecho                                        213 ██████████████████████████████████████████████████████████████████████
+  Medicina y Ciencias de la Salud                212 █████████████████████████████████████████████████████████████████████
+  Ingeniería Civil y Arquitectura                129 ██████████████████████████████████████████
+  Psicología y Ciencias Sociales                 142 ██████████████████████████████████████████████
+  Matemática y Estadística                       131 ███████████████████████████████████████████
+  Física y Química                               179 ██████████████████████████████████████████████████████████
+  Literatura y Humanidades                       210 █████████████████████████████████████████████████████████████████████
+  Biología y Medio Ambiente                       73 ███████████████████████
+
+Métodos de asignación de categoría:
+  mapeo_fuente              764
+  palabras_clave            477
+  revision_manual           196
+  categoria_mantenida       170
+  correccion_explicita      68

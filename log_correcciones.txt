@@ -1,0 +1,91 @@
+Cambios de categoría: 88
+Cambios solo de confianza: 346
+
+CAT [83] Informática e Ingeniería en Sistemas -> Literatura y Humanidades | Directorio Telefónico de Guatemala Metropolitano Edición: 20
+CAT [85] Informática e Ingeniería en Sistemas -> Derecho | Tecnologías de la información y de las comunicaciones: aspec
+CAT [88] Informática e Ingeniería en Sistemas -> Administración y Ciencias Económicas | Management Del Nuevo Siglo
+CAT [103] Biología y Medio Ambiente -> Informática e Ingeniería en Sistemas | Implantación de Sistemas Operativos (GRADO SUP.).
+CAT [109] Informática e Ingeniería en Sistemas -> Psicología y Ciencias Sociales | Guía de estudios universitarios y terciarios de la República
+CAT [119] Informática e Ingeniería en Sistemas -> Matemática y Estadística | Técnicas Cuantitativas para la Gestión en la Ingeniería del 
+CAT [122] Informática e Ingeniería en Sistemas -> Literatura y Humanidades | Bibliografía española: Monografías
+CAT [131] Informática e Ingeniería en Sistemas -> Ingeniería Civil y Arquitectura | 100 años de ingeniería construyendo el Uruguay
+CAT [197] Administración y Ciencias Económicas -> Psicología y Ciencias Sociales | Indice español de ciencias sociales: Economía, sociología y 
+CAT [202] Administración y Ciencias Económicas -> Psicología y Ciencias Sociales | Memoria y cuenta que el Ministro de Educación presenta al Co
+CAT [262] Administración y Ciencias Económicas -> Informática e Ingeniería en Sistemas | Secretos Del Trafico Web
+CAT [325] Administración y Ciencias Económicas -> Biología y Medio Ambiente | Bases Para Una Estrategia de Capacitacion Para la Modernizac
+CAT [354] Administración y Ciencias Económicas -> Matemática y Estadística | Gestión logística integral - 3ra edición: Las mejores prácti
+CAT [365] Psicología y Ciencias Sociales -> Administración y Ciencias Económicas | Cambio O Fuera: Dirigir en el Siglo XXI
+CAT [372] Literatura y Humanidades -> Psicología y Ciencias Sociales | La cultura de género en las organizaciones escolares: motiva
+CAT [373] Medicina y Ciencias de la Salud -> Biología y Medio Ambiente | Enfermedades forestales en México
+CAT [536] Administración y Ciencias Económicas -> Derecho | Curso de finanzas, derecho financiero y tributario: Ciencia 
+CAT [537] Administración y Ciencias Económicas -> Derecho | Curso de finanzas, derecho financiero y tributario
+CAT [561] Medicina y Ciencias de la Salud -> Psicología y Ciencias Sociales | Boletín de la Institución Libre de Enseñanza
+CAT [591] Física y Química -> Medicina y Ciencias de la Salud | Tratado de química orgánica aplicada a la farmacia y de farm
+CAT [640] Física y Química -> Medicina y Ciencias de la Salud | Periodontologia Clinica E Implantologia Odontologica
+CAT [663] Medicina y Ciencias de la Salud -> Derecho | Boletín del depósito legal de Andalucía: Monografías
+CAT [692] Informática e Ingeniería en Sistemas -> Medicina y Ciencias de la Salud | Programación docente de enfermería y fisioterapia
+CAT [707] Medicina y Ciencias de la Salud -> Psicología y Ciencias Sociales | Guía de las enseñanzas universitarias
+CAT [724] Administración y Ciencias Económicas -> Medicina y Ciencias de la Salud | Administración de servicios de alimentación. Calidad, nutric
+CAT [730] Psicología y Ciencias Sociales -> Medicina y Ciencias de la Salud | Nutricion Pediatrica
+CAT [775] Literatura y Humanidades -> Ingeniería Civil y Arquitectura | MF0642_3 - Servicios en obra civil
+CAT [785] Ingeniería Civil y Arquitectura -> Administración y Ciencias Económicas | Guia de domicilio é industrial de Lima y comercial de la pro
+CAT [799] Ingeniería Civil y Arquitectura -> Derecho | Diario de los debates
+CAT [804] Psicología y Ciencias Sociales -> Literatura y Humanidades | Datos para la Historia del Colegio de Minería, recogidos e c
+CAT [806] Ingeniería Civil y Arquitectura -> Derecho | Colección legislativa de España
+CAT [862] Ingeniería Civil y Arquitectura -> Literatura y Humanidades | Bilindex: A Bilingual Spanish-English Subject Heading List
+CAT [866] Ingeniería Civil y Arquitectura -> Literatura y Humanidades | La música, una construcción colectiva: Una experiencia para 
+CAT [875] Ingeniería Civil y Arquitectura -> Psicología y Ciencias Sociales | Aportes de las ciencias sociales y humanas al análisis de la
+CAT [893] Ingeniería Civil y Arquitectura -> Informática e Ingeniería en Sistemas | Colección La ingeniería en el Perú: Las universidades
+CAT [921] Medicina y Ciencias de la Salud -> Psicología y Ciencias Sociales | Terapia Cognitivo-Conductual. TCC. Manual de Técnicas y Tera
+CAT [923] Psicología y Ciencias Sociales -> Medicina y Ciencias de la Salud | Terapia de Esquemas. Manual de Técnicas y Terapias Cognitiva
+CAT [952] Literatura y Humanidades -> Psicología y Ciencias Sociales | Jacques Lacan
+CAT [959] Literatura y Humanidades -> Psicología y Ciencias Sociales | Jacques Lacan: esbozo de una vida, historia de un sistema de
+CAT [960] Ingeniería Civil y Arquitectura -> Psicología y Ciencias Sociales | Freud Y Lacan: psicoanálisis 2 hablados
+CAT [984] Psicología y Ciencias Sociales -> Medicina y Ciencias de la Salud | Sociología: libro de texto para escuelas preparatorias, de t
+CAT [987] Psicología y Ciencias Sociales -> Administración y Ciencias Económicas | Teorías de la sociología contemporánea
+CAT [1035] Psicología y Ciencias Sociales -> Administración y Ciencias Económicas | Psicología organizacional - 1ra edición: Perspectiva y avanc
+CAT [1056] Psicología y Ciencias Sociales -> Medicina y Ciencias de la Salud | Neurología de la conducta y neuropsicología
+CAT [1060] Literatura y Humanidades -> Psicología y Ciencias Sociales | Desarrollo cognitivo y educación. Tomo 1
+CAT [1066] Psicología y Ciencias Sociales -> Medicina y Ciencias de la Salud | Trastornos de Memoria en la Practica Psiquiatrica
+CAT [1152] Literatura y Humanidades -> Matemática y Estadística | Matematica Discreta
+CAT [1168] Literatura y Humanidades -> Matemática y Estadística | Análisis matemático 1: Teoría, práctica y aplicaciones
+CAT [1176] Administración y Ciencias Económicas -> Derecho | Colección legislativa de España ...: Parte 1. Legislación y 
+CAT [1187] Psicología y Ciencias Sociales -> Matemática y Estadística | CURSO DE ECUACIONES DIFERENCIALES ORDINARIAS. 2.a edición
+CAT [1200] Física y Química -> Matemática y Estadística | Métodos estadísticos aplicados a las Ciencias de la Activida
+CAT [1202] Administración y Ciencias Económicas -> Matemática y Estadística | Estadística aplicada a la mercadotecnia: teoría y casos prác
+CAT [1209] Informática e Ingeniería en Sistemas -> Matemática y Estadística | Estadistica Aplicada Para La Investigacion Cientifica: Ejemp
+CAT [1238] Física y Química -> Derecho | Colección Legislativa Año 2005
+CAT [1240] Derecho -> Psicología y Ciencias Sociales | Estudios en España: nivel universitario
+CAT [1245] Física y Química -> Psicología y Ciencias Sociales | La educación superior contemporánea
+CAT [1262] Física y Química -> Medicina y Ciencias de la Salud | Tratado de química orgánica aplicada á la farmacia y de farm
+CAT [1263] Física y Química -> Medicina y Ciencias de la Salud | Tratado de química orgánica teórico y práctico aplicado espe
+CAT [1281] Física y Química -> Medicina y Ciencias de la Salud | Anales del Círculo Médico Argentino
+CAT [1282] Física y Química -> Psicología y Ciencias Sociales | Guía de la enseñanza superior, 1965
+CAT [1290] Derecho -> Matemática y Estadística | Guía de estudios superiores en la República argentina: Terce
+CAT [1294] Física y Química -> Literatura y Humanidades | Eduardo Césarman: un poeta del conocimiento
+CAT [1295] Física y Química -> Matemática y Estadística | Química molecular estadística : termodinámica estadística pa
+CAT [1298] Física y Química -> Psicología y Ciencias Sociales | Carrerras universitarias: titulos que torgan las institucion
+CAT [1306] Psicología y Ciencias Sociales -> Física y Química | Boletín de la Sociedad Química del Perú
+CAT [1329] Física y Química -> Matemática y Estadística | Matematica y fisica cuantica: Notas tomadas en el curso dict
+CAT [1334] Psicología y Ciencias Sociales -> Física y Química | Revista de la Sociedad Química de México
+CAT [1341] Física y Química -> Medicina y Ciencias de la Salud | La Semana médica
+CAT [1343] Física y Química -> Ingeniería Civil y Arquitectura | Boletín de minas, industria y construcciones
+CAT [1352] Física y Química -> Matemática y Estadística | Análisis y control. Grado superior
+CAT [1452] Informática e Ingeniería en Sistemas -> Psicología y Ciencias Sociales | Pensar las Redes Sociales
+CAT [1460] Derecho -> Literatura y Humanidades | Historia de la Filosofia del Derecho
+CAT [1464] Derecho -> Literatura y Humanidades | De la filosofía del derecho
+CAT [1466] Literatura y Humanidades -> Psicología y Ciencias Sociales | La investigación en la enseñanza de la historia en América l
+CAT [1477] Literatura y Humanidades -> Ingeniería Civil y Arquitectura | América Latina en la clase de Historia
+CAT [1483] Informática e Ingeniería en Sistemas -> Literatura y Humanidades | Historia general de América Latina: Procesos americanos haci
+CAT [1509] Literatura y Humanidades -> Administración y Ciencias Económicas | El periodista en la telaraña: nueva economía, comunicación, 
+CAT [1510] Administración y Ciencias Económicas -> Medicina y Ciencias de la Salud | Mercado laboral de profesionistas en México: Diagnóstico, 19
+CAT [1526] Literatura y Humanidades -> Ingeniería Civil y Arquitectura | Apreciación del arte
+CAT [1543] Ingeniería Civil y Arquitectura -> Biología y Medio Ambiente | Biologia Celular Y Molecular
+CAT [1545] Física y Química -> Biología y Medio Ambiente | Biología celular y molecular: conceptos y experimentos (6a. 
+CAT [1546] Física y Química -> Biología y Medio Ambiente | Biología celular y molecular: conceptos y experimentos
+CAT [1568] Psicología y Ciencias Sociales -> Biología y Medio Ambiente | Medio ambiente y agricultura ecológica: I Congreso Internaci
+CAT [1612] Biología y Medio Ambiente -> Medicina y Ciencias de la Salud | Diagnostico Microbiologico
+CAT [1626] Psicología y Ciencias Sociales -> Biología y Medio Ambiente | Botánica general colombiana aplicada a la agricultura y las 
+CAT [1632] Biología y Medio Ambiente -> Derecho | Colección legislativa completa de la republica Mexicana con 
+CAT [1636] Biología y Medio Ambiente -> Derecho | Coleccion legislativa completa de la Republica Mexicana con 
+CAT [1638] Biología y Medio Ambiente -> Psicología y Ciencias Sociales | Transformación del conocimiento en bienestar social
